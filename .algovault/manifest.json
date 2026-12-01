@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-11-30T15:10:56.074Z",
+  "lastUpdated": "2026-12-01T03:22:32.004Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -300,9 +300,9 @@
           ],
           "solutions": {
             "java": {
-              "syncedAt": 1791975510266,
+              "syncedAt": 1796095352004,
               "runtime": "0 ms",
-              "memory": "41.4 MB",
+              "memory": "42.1 MB",
               "githubPath": "LeetCode/Array/House Robber/"
             }
           }
