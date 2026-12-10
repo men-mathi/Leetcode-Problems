@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-01T03:26:43.571Z",
+  "lastUpdated": "2026-12-10T00:04:17.744Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -1039,6 +1039,30 @@
               "runtime": "1 ms",
               "memory": "76.6 MB",
               "githubPath": "LeetCode/Array/Maximum Subarray/"
+            }
+          }
+        },
+        "top-k-frequent-elements": {
+          "questionId": "347",
+          "title": "Top K Frequent Elements",
+          "titleSlug": "top-k-frequent-elements",
+          "difficulty": "Medium",
+          "tags": [
+            "Array",
+            "Hash Table",
+            "Divide and Conquer",
+            "Sorting",
+            "Heap (Priority Queue)",
+            "Bucket Sort",
+            "Counting",
+            "Quickselect"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1796861057744,
+              "runtime": "16 ms",
+              "memory": "47.2 MB",
+              "githubPath": "LeetCode/Array/Top K Frequent Elements/"
             }
           }
         }
