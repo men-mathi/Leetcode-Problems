@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-10T00:04:17.744Z",
+  "lastUpdated": "2026-12-30T07:53:21.852Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -1063,6 +1063,23 @@
               "runtime": "16 ms",
               "memory": "47.2 MB",
               "githubPath": "LeetCode/Array/Top K Frequent Elements/"
+            }
+          }
+        },
+        "max-consecutive-ones": {
+          "questionId": "485",
+          "title": "Max Consecutive Ones",
+          "titleSlug": "max-consecutive-ones",
+          "difficulty": "Easy",
+          "tags": [
+            "Array"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1798617201852,
+              "runtime": "4 ms",
+              "memory": "52.3 MB",
+              "githubPath": "LeetCode/Array/Max Consecutive Ones/"
             }
           }
         }
