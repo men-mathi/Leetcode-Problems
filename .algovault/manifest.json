@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-31T05:06:38.129Z",
+  "lastUpdated": "2026-12-31T06:12:49.845Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -1102,6 +1102,25 @@
               "runtime": "0 ms",
               "memory": "47.1 MB",
               "githubPath": "LeetCode/Array/Missing Number/"
+            }
+          }
+        },
+        "rotate-array": {
+          "questionId": "189",
+          "title": "Rotate Array",
+          "titleSlug": "rotate-array",
+          "difficulty": "Medium",
+          "tags": [
+            "Array",
+            "Math",
+            "Two Pointers"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1798697569845,
+              "runtime": "1 ms",
+              "memory": "63.4 MB",
+              "githubPath": "LeetCode/Array/Rotate Array/"
             }
           }
         }
