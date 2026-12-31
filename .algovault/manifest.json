@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-31T11:31:57.083Z",
+  "lastUpdated": "2026-12-31T13:28:23.116Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -1159,6 +1159,23 @@
               "runtime": "0 ms",
               "memory": "43.4 MB",
               "githubPath": "LeetCode/Array/Remove Element/"
+            }
+          }
+        },
+        "merge-sorted-array": {
+          "questionId": "",
+          "title": "Merge Sorted Array",
+          "titleSlug": "merge-sorted-array",
+          "difficulty": "Easy",
+          "tags": [
+            "General"
+          ],
+          "solutions": {
+            "1112141516171318101920212223789            else{                nums1[k]=nums2[j];            }            k--;        }        while(j>=0){                j--;            nums1[k]=nums2[j];            }            j--;            k--;        }    }}            if(nums1[i]>nums2[j]){                nums1[k]=nums1[i];                i--;": {
+              "syncedAt": 1798723703116,
+              "runtime": "N/A",
+              "memory": "N/A",
+              "githubPath": "LeetCode/General/Merge Sorted Array/"
             }
           }
         }
