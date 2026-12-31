@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-31T05:02:40.227Z",
+  "lastUpdated": "2026-12-31T05:03:24.368Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -1016,9 +1016,9 @@
           ],
           "solutions": {
             "java": {
-              "syncedAt": 1795848466213,
-              "runtime": "23 ms",
-              "memory": "92.8 MB",
+              "syncedAt": 1798693404368,
+              "runtime": "26 ms",
+              "memory": "96.9 MB",
               "githubPath": "LeetCode/Array/Contains Duplicate/"
             }
           }
@@ -1080,24 +1080,6 @@
               "runtime": "4 ms",
               "memory": "52.3 MB",
               "githubPath": "LeetCode/Array/Max Consecutive Ones/"
-            }
-          }
-        },
-        "move-zeroes": {
-          "questionId": "283",
-          "title": "Move Zeroes",
-          "titleSlug": "move-zeroes",
-          "difficulty": "Easy",
-          "tags": [
-            "Array",
-            "Two Pointers"
-          ],
-          "solutions": {
-            "java": {
-              "syncedAt": 1798693360226,
-              "runtime": "2 ms",
-              "memory": "47.6 MB",
-              "githubPath": "LeetCode/Array/Move Zeroes/"
             }
           }
         }
