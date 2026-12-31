@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-31T06:12:49.845Z",
+  "lastUpdated": "2026-12-31T06:15:16.691Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -1121,6 +1121,26 @@
               "runtime": "1 ms",
               "memory": "63.4 MB",
               "githubPath": "LeetCode/Array/Rotate Array/"
+            }
+          }
+        },
+        "array-partition": {
+          "questionId": "561",
+          "title": "Array Partition",
+          "titleSlug": "array-partition",
+          "difficulty": "Easy",
+          "tags": [
+            "Array",
+            "Greedy",
+            "Sorting",
+            "Counting Sort"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1798697716691,
+              "runtime": "18 ms",
+              "memory": "49.4 MB",
+              "githubPath": "LeetCode/Array/Array Partition/"
             }
           }
         }
