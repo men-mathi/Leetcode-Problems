@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-31T06:28:10.759Z",
+  "lastUpdated": "2026-12-31T11:27:52.257Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -131,9 +131,9 @@
           ],
           "solutions": {
             "java": {
-              "syncedAt": 1786772162036,
-              "runtime": "0 ms",
-              "memory": "46.9 MB",
+              "syncedAt": 1798716472257,
+              "runtime": "1 ms",
+              "memory": "46.5 MB",
               "githubPath": "LeetCode/Array/Remove Duplicates from Sorted Array/"
             }
           }
