@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-31T05:03:24.368Z",
+  "lastUpdated": "2026-12-31T05:06:38.129Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -1080,6 +1080,28 @@
               "runtime": "4 ms",
               "memory": "52.3 MB",
               "githubPath": "LeetCode/Array/Max Consecutive Ones/"
+            }
+          }
+        },
+        "missing-number": {
+          "questionId": "268",
+          "title": "Missing Number",
+          "titleSlug": "missing-number",
+          "difficulty": "Easy",
+          "tags": [
+            "Array",
+            "Hash Table",
+            "Math",
+            "Binary Search",
+            "Bit Manipulation",
+            "Sorting"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1798693598129,
+              "runtime": "0 ms",
+              "memory": "47.1 MB",
+              "githubPath": "LeetCode/Array/Missing Number/"
             }
           }
         }
