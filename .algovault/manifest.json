@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-31T06:15:16.691Z",
+  "lastUpdated": "2026-12-31T06:28:10.759Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -1117,9 +1117,9 @@
           ],
           "solutions": {
             "java": {
-              "syncedAt": 1798697569845,
-              "runtime": "1 ms",
-              "memory": "63.4 MB",
+              "syncedAt": 1798698490759,
+              "runtime": "5 ms",
+              "memory": "268.4 MB",
               "githubPath": "LeetCode/Array/Rotate Array/"
             }
           }
