@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-31T11:27:52.257Z",
+  "lastUpdated": "2026-12-31T11:31:57.083Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -1141,6 +1141,24 @@
               "runtime": "18 ms",
               "memory": "49.4 MB",
               "githubPath": "LeetCode/Array/Array Partition/"
+            }
+          }
+        },
+        "remove-element": {
+          "questionId": "27",
+          "title": "Remove Element",
+          "titleSlug": "remove-element",
+          "difficulty": "Easy",
+          "tags": [
+            "Array",
+            "Two Pointers"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1798716717083,
+              "runtime": "0 ms",
+              "memory": "43.4 MB",
+              "githubPath": "LeetCode/Array/Remove Element/"
             }
           }
         }
