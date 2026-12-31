@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-31T13:40:16.860Z",
+  "lastUpdated": "2026-12-31T15:33:42.365Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -1182,6 +1182,24 @@
               "runtime": "N/A",
               "memory": "N/A",
               "githubPath": "LeetCode/General/Merge Sorted Array/"
+            }
+          }
+        },
+        "product-of-array-except-self": {
+          "questionId": "238",
+          "title": "Product of Array Except Self",
+          "titleSlug": "product-of-array-except-self",
+          "difficulty": "Medium",
+          "tags": [
+            "Array",
+            "Prefix Sum"
+          ],
+          "solutions": {
+            "java": {
+              "syncedAt": 1798731222365,
+              "runtime": "2 ms",
+              "memory": "72.2 MB",
+              "githubPath": "LeetCode/Array/Product of Array Except Self/"
             }
           }
         }
