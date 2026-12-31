@@ -4,7 +4,7 @@
 A professionally structured collection of topic-wise DSA solutions, optimized coding patterns, and interview-focused problem solving designed for technical excellence, competitive programming, and software engineering career growth.
 
 <p align="center">
-  <img src="https://github-readme-leetcode-card.romitsagu.com/MenmathiAnand?theme=tokyonight&show=graph,recent&v=1798723703137" width="100%" />
+  <img src="https://github-readme-leetcode-card.romitsagu.com/MenmathiAnand?theme=tokyonight&show=graph,recent&v=1798724416894" width="100%" />
 </p>
 
 # 📚 Structured Problem Solving Topics
@@ -43,7 +43,7 @@ A professionally structured collection of topic-wise DSA solutions, optimized co
 | 494 | [Target Sum](./Array/Target%20Sum/) | Medium |
 | 561 | [Array Partition](./Array/Array%20Partition/) | Easy |
 | 643 | [Maximum Average Subarray I](./Array/Maximum%20Average%20Subarray%20I/) | Easy |
-| 724 | [Find Pivot Index](./Array/Find%20Pivot%20Index/) | Easy |
+| 724 | [Find Pivot Index](./General/Find%20Pivot%20Index/) | Easy |
 | 881 | [Boats to Save People](./Array/Boats%20to%20Save%20People/) | Medium |
 | 930 | [Binary Subarrays With Sum](./Array/Binary%20Subarrays%20With%20Sum/) | Medium |
 | 986 | [Interval List Intersections](./Array/Interval%20List%20Intersections/) | Medium |

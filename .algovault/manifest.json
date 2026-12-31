@@ -1,6 +1,6 @@
 {
   "version": "3.0.0",
-  "lastUpdated": "2026-12-31T13:28:23.116Z",
+  "lastUpdated": "2026-12-31T13:40:16.860Z",
   "platforms": {
     "leetcode": {
       "submissions": {
@@ -964,6 +964,12 @@
               "runtime": "1 ms",
               "memory": "46.9 MB",
               "githubPath": "LeetCode/Array/Find Pivot Index/"
+            },
+            "123456789101112131415161718class solution {    public int pivotindex(int[] nums) {        int total=0;      for(int i=0;i<nums.length;i++){        total+=nums[i];      }      int leftsum=0;      int rightsum=0;      for(int i=0;i<nums.length;i++){        rightsum=total-leftsum-nums[i];        if(leftsum==rightsum){            return i;        }        leftsum+=nums[i];      }      return -1;            }": {
+              "syncedAt": 1798724416860,
+              "runtime": "N/A",
+              "memory": "N/A",
+              "githubPath": "LeetCode/General/Find Pivot Index/"
             }
           }
         },
